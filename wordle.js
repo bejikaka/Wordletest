@@ -30,6 +30,10 @@ function enter() { /* i use this function for entering the guess and can only do
         col = 0;
     }
 }
+function del(){
+    cells[row * 5 + col].textContent="";
+    col=col-1;
+}
 
 function verifword(word) { 
     let start = row * 5;
@@ -102,3 +106,4 @@ function addv(){ write("V"); }
 function addb(){ write("B"); }
 function addn(){ write("N"); }
 function addm(){ write("M"); }
+
