@@ -1,0 +1,80 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 100px;
+    height: 100vh;
+    
+}
+
+#guesses {
+    border: 2px solid #aaa;
+    padding: 8px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    width: fit-content;
+    margin-bottom: 40px;
+    background-color: white;
+    
+}
+.green {
+    background-color: #6aaa64;
+    color:white;
+}
+
+.yellow {
+    background-color: #c9b458;
+    color: white;
+}
+
+.gray {
+    background-color: #787c7e;
+    color: white;
+}
+
+.try {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+body{
+    background-color: aquamarine;
+}
+
+.gr {
+    width: 60px;
+    height: 60px;
+
+    border: 2px solid #555;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+input {
+    width: 50px;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+    font-weight: bold;
+}
